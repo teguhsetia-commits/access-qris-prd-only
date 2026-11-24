@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.openai/
+.sites/
+*.log
+*.zip
+*.tar.gz
+__pycache__/

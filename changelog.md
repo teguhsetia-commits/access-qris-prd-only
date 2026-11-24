@@ -1,0 +1,12 @@
+# Changelog — Access QRIS PRD Only
+
+## 0.1.0 — 2026-11-24
+
+- Menyiapkan repositori terpisah `teguhsetia-commits/access-qris-prd-only` untuk input eksperimen A sesuai permintaan pengguna.
+- Menyusun PRD dalam README.md dan salinan identik PRD.md; mempertahankan kebutuhan produk FR-01–FR-12 yang setara dengan jalur pembanding.
+- Menyediakan tujuan, user needs/stories, scope, kebutuhan fungsional/nonfungsional, aturan produk dan kriteria penerimaan dalam satu PRD.
+- Memulai riwayat terpisah dengan dokumen input; belum membuat aplikasi baseline, tes, deployment atau hasil perbandingan.
+- Mendokumentasikan bahwa sesi persiapan telah mengetahui konteks UX sebelumnya; implementasi PRD Only independen belum dijalankan.
+- Tidak memasukkan skill UX, spesifikasi UX terpisah, instruksi agen khusus UX, source jalur lain, atau bukti HP pribadi ke input baseline.
+
+Catatan ini merekam tahap persiapan saat ini. Tidak ada commit/iterasi atau tanggal eksperimen yang dibuat mundur untuk menyerupai jadwal pada gambar contoh.

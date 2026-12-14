@@ -7,11 +7,11 @@
 | Mata kuliah | Rekayasa Interaksi |
 | Jalur | **Eksperimen A — PRD Only** |
 | Produk | Prototipe website perbaikan pembayaran QRIS Access by KAI |
-| Versi PRD | 1.0 — 24 November 2026 |
+| Versi PRD | 1.1 — 1 Desember 2026 |
 | Repositori | `teguhsetia-commits/access-qris-prd-only` |
-| Tahap | Persiapan input PRD; aplikasi baseline belum diimplementasikan |
+| Tahap | Website PRD Only telah diimplementasikan; pembayaran tetap simulasi |
 
-README ini merupakan PRD pengumpulan. `PRD.md` berisi salinan identik agar eksperimen dapat menggunakan satu dokumen input bernama PRD.md. Keduanya bukan dua sumber kebutuhan yang berbeda; setiap perubahan PRD harus diselaraskan.
+README ini memuat kebutuhan produk dan status implementasi. `PRD.md` pada repositori menyimpan dokumen awal yang digunakan sebagai input proyek.
 
 ## 1. Product overview
 
@@ -95,21 +95,21 @@ Kebutuhan produk FR-01–FR-12 dipertahankan setara dengan jalur PRD + UX Skill 
 
 Penerimaan teknis minimum: pencarian memvalidasi input; checkout membuat satu order pada jalur submit yang sama; resume/refresh menjaga ID, QR aktif dan deadline; expired/terminal menolak PAY; verifying menolak bayar ulang, mendukung cek/retry; paid menampilkan tiket demo; nominal konsisten; storage divalidasi; seluruh transaksi tetap simulasi.
 
-Keberhasilan UX kelak diukur melalui sukses tugas resume, pemahaman status/deadline, keberhasilan menemukan tiket, waktu tugas, kesalahan, bantuan moderator dan kemudahan. Belum ada hasil tes baseline, target numerik yang disepakati, data peserta, nilai SUS/CSAT, atau angka peningkatan yang dapat dilaporkan. Kriteria produk pada PRD ini tetap dapat dijadikan dasar tes yang ditulis saat implementasi.
+Keberhasilan UX diukur melalui penyelesaian tugas, pemahaman status dan batas waktu, keberhasilan menemukan tiket, waktu, kesalahan, bantuan moderator, dan kemudahan. Dua belas tes domain baseline lulus. Hasil sesi peserta dan ukuran peningkatan UX masih belum tersedia.
 
 ## 10. Asumsi dan dependencies
 
-Tahap ini memerlukan browser dan sarana pengembangan website yang dapat berjalan lokal. Stack belum ditetapkan untuk baseline; pemilihan dan alasannya dicatat saat implementasi. Profil, jadwal, tarif dan ketersediaan bukan data produksi. Dukungan deeplink atau pembaruan QR provider nyata belum diketahui.
+Tahap ini memerlukan browser dan sarana pengembangan website yang dapat berjalan lokal. Implementasi menggunakan HTML, CSS, JavaScript ES modules dan Node.js untuk server/tes, tanpa dependency aplikasi atau build. Pilihan ini memudahkan menjalankan source lokal. Profil, jadwal, tarif dan ketersediaan bukan data produksi. Dukungan deeplink atau pembaruan QR provider nyata belum diketahui.
 
 Integrasi produksi kelak memerlukan autentikasi, provider resmi, API status, inventori, invalidasi QR lama dan idempotensi. Dependency tersebut tidak diasumsikan tersedia pada baseline. Bukti asli dan tangkapan layar yang mengandung data pribadi tetap berada di luar repo.
 
 ## 11. Ketentuan eksperimen dan pencatatan
 
-Input produk untuk implementasi adalah PRD ini (tersedia identik sebagai PRD.md). README memudahkan pemeriksaan dosen; changelog mencatat perubahan dan tidak menjadi spesifikasi tambahan. Source, tes dan catatan hasil baru ditambahkan ketika benar-benar dihasilkan pada jalur baseline.
+Input produk untuk implementasi tersedia sebagai `PRD.md`. README merangkum kebutuhan dan status proyek. Changelog mencatat perubahan implementasi dan hasil pemeriksaan teknis.
 
 Gunakan platform/model yang sama dengan eksperimen pembanding bila tersedia dan catat identitasnya saat pelaksanaan. Catat waktu mulai/selesai aktual, prompt/iterasi, keputusan dan revisi. Label Minggu 16–21/23–28 pada contoh adalah ilustrasi jadwal; bukan tanggal pelaksanaan yang otomatis berlaku untuk proyek ini.
 
-Sesi persiapan repo ini telah mengetahui dokumen UX dari pekerjaan sebelumnya. Karena itu pembuatan repo ini tidak membuktikan eksperimen terkontrol PRD Only telah dilaksanakan. Implementasi baseline berikutnya perlu konteks terpisah yang hanya menerima PRD ini dan instruksi pelaksanaan; catat batas kontrol yang masih tersisa. Jangan melabeli source salinan versi UX sebagai hasil baseline independen.
+Sesi persiapan repo ini telah mengetahui dokumen UX dari pekerjaan sebelumnya. Karena itu pembuatan repo ini tidak membuktikan eksperimen terkontrol PRD Only telah dilaksanakan. Implementasi pada 1 Desember 2026 dikerjakan sebagai source baru dari PRD ini dalam percakapan yang sama, dengan panduan frontend bawaan lingkungan. Karena konteks dan panduan tersebut, hasil ini tidak diklaim sebagai eksperimen terkontrol yang terisolasi. Skill UX dan source aplikasi jalur pembanding tidak disalin ke implementasi ini. Jangan melabeli source salinan versi UX sebagai hasil baseline independen.
 
 Bandingkan kelengkapan fitur, kesesuaian UX, konsistensi desain, hasil uji, jumlah revisi dan waktu pengembangan berdasarkan data aktual. Perbandingan belum dapat dilakukan pada tahap ini.
 
@@ -117,10 +117,31 @@ Bandingkan kelengkapan fitur, kesesuaian UX, konsistensi desain, hasil uji, juml
 
 | Deliverable | Status saat persiapan repo |
 |---|---|
-| PRD dalam README.md dan salinan PRD.md | Disiapkan; isi identik. |
+| PRD dalam README.md dan PRD.md | Kebutuhan dan status terkini tersedia pada README. PRD.md memuat dokumen input awal. |
 | changelog.md | Mencatat persiapan dan perubahan nyata. |
-| Source aplikasi baseline | Belum dibuat. |
-| Tes dan hasil baseline | Belum tersedia; hasil jalur UX tidak dihitung sebagai hasil baseline. |
+| Source aplikasi baseline | Tersedia: index.html, styles.css, app.js dan model.mjs. |
+| Tes dan hasil baseline | 12 tes domain baseline lulus; alur browser resume/refresh, checkout, verifikasi/retry, QR expired, tiket dan pembatalan diperiksa. |
 | Deployment | Belum dilakukan. |
 
-Seluruh server tetap berhenti sesuai permintaan pengguna. Membuat repo atau mengunggah PRD tidak menyalakan website dan tidak memberikan izin deployment baru.
+Server hanya dijalankan sementara untuk pengujian pada 1 Desember dan dihentikan setelahnya. Unggah source tidak melakukan deployment situs online.
+
+
+## 13. Menjalankan website
+
+Memerlukan Node.js. Dari folder repo, jalankan:
+
+```sh
+npm start
+```
+
+Buka http://127.0.0.1:4174/ (berbeda dari port versi PRD + UX). Hentikan dengan Ctrl+C. Tanpa instalasi dependency aplikasi.
+
+Untuk pengujian:
+
+```sh
+npm test
+```
+
+Storage baseline memakai namespace `access-prd-only-orders-v1`, terpisah dari versi PRD + UX. Pesanan simulasi tersimpan di browser melalui localStorage. Stack prototipe menggunakan HTML, CSS, JavaScript, dan server lokal Node.js, tanpa PHP atau basis data server. Semua akun, kursi, jadwal, kode QR dan tiket adalah contoh.
+
+Pemeriksaan browser 1 Desember: akses ulang dan refresh mempertahankan QR/deadline, verifikasi meniadakan bayar ulang, retry berhasil, pembaruan QR mempertahankan deadline order, pencarian invalid ditolak, checkout hingga QR berjalan, pembatalan dapat dibatalkan/dikonfirmasi, dan tiket digital tampil. Console yang diperiksa tidak memiliki error JavaScript. Regresi lintas browser, pengujian peserta dan audit aksesibilitas menyeluruh belum dilakukan.

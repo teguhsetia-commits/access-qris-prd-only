@@ -1,5 +1,14 @@
 # Changelog — Access QRIS PRD Only
 
+## 1.0.0 — 2026-12-01
+
+- Membangun website baru dari PRD: beranda, pencarian/jadwal fixture, checkout, QRIS, daftar/detail order, simulasi verifikasi, tiket demo dan bantuan.
+- Memusatkan state dan validasi pada model.mjs; identitas, dua deadline dan pencegahan bayar ulang diuji. Storage terpisah dari jalur UX.
+- Menambahkan server lokal port 4174, package.json dan 12 tes domain yang lulus. Tidak memerlukan dependency aplikasi.
+- Memeriksa alur browser lengkap, resume/refresh, QR expired/renew, gangguan cek/retry, tiket, validasi dan pembatalan. Tidak ada klaim pengujian peserta atau semua platform.
+- Source baseline ditulis baru. Sesi masih mengetahui konteks UX dan memakai panduan frontend bawaan; batas eksperimen dicatat pada PRD.
+- Kode PRD + UX tidak diubah; unggah source bukan deployment publik.
+
 ## 0.1.0 — 2026-11-24
 
 - Menyiapkan repositori terpisah `teguhsetia-commits/access-qris-prd-only` untuk input eksperimen A sesuai permintaan pengguna.

@@ -1,5 +1,10 @@
 # Changelog — Access QRIS PRD Only
 
+## 1.0.1 — 2026-12-14
+
+- Menerbitkan [website PRD Only di GitHub Pages](https://teguhsetia-commits.github.io/access-qris-prd-only/) dan memeriksa beranda serta akses ke QRIS simulasi.
+- Menautkan website dan perbandingan kedua versi dari README.
+
 ## 1.0.0 — 2026-12-01
 
 - Membangun website baru dari PRD: beranda, pencarian/jadwal fixture, checkout, QRIS, daftar/detail order, simulasi verifikasi, tiket demo dan bantuan.

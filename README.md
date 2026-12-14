@@ -10,6 +10,7 @@
 | Versi PRD | 1.1 — 1 Desember 2026 |
 | Repositori | `teguhsetia-commits/access-qris-prd-only` |
 | Tahap | Website PRD Only telah diimplementasikan; pembayaran tetap simulasi |
+| Website | [Baseline PRD Only di GitHub Pages](https://teguhsetia-commits.github.io/access-qris-prd-only/) |
 
 README ini memuat kebutuhan produk dan status implementasi. `PRD.md` pada repositori menyimpan dokumen awal yang digunakan sebagai input proyek.
 
@@ -111,19 +112,19 @@ Gunakan platform/model yang sama dengan eksperimen pembanding bila tersedia dan 
 
 Sesi persiapan repo ini telah mengetahui dokumen UX dari pekerjaan sebelumnya. Karena itu pembuatan repo ini tidak membuktikan eksperimen terkontrol PRD Only telah dilaksanakan. Implementasi pada 1 Desember 2026 dikerjakan sebagai source baru dari PRD ini dalam percakapan yang sama, dengan panduan frontend bawaan lingkungan. Karena konteks dan panduan tersebut, hasil ini tidak diklaim sebagai eksperimen terkontrol yang terisolasi. Skill UX dan source aplikasi jalur pembanding tidak disalin ke implementasi ini. Jangan melabeli source salinan versi UX sebagai hasil baseline independen.
 
-Bandingkan kelengkapan fitur, kesesuaian UX, konsistensi desain, hasil uji, jumlah revisi dan waktu pengembangan berdasarkan data aktual. Perbandingan belum dapat dilakukan pada tahap ini.
+[Perbandingan dengan PRD + UX Skill](https://github.com/teguhsetia-commits/access-qris-prd-ux-skill/blob/main/PERBANDINGAN.md) mencatat perbedaan dokumentasi, implementasi, dan pemeriksaan teknis.
 
 ## 12. Status deliverables
 
-| Deliverable | Status saat persiapan repo |
+| Deliverable | Status pengumpulan |
 |---|---|
 | PRD dalam README.md dan PRD.md | Kebutuhan dan status terkini tersedia pada README. PRD.md memuat dokumen input awal. |
 | changelog.md | Mencatat persiapan dan perubahan nyata. |
 | Source aplikasi baseline | Tersedia: index.html, styles.css, app.js dan model.mjs. |
 | Tes dan hasil baseline | 12 tes domain baseline lulus; alur browser resume/refresh, checkout, verifikasi/retry, QR expired, tiket dan pembatalan diperiksa. |
-| Deployment | Belum dilakukan. |
+| Deployment | [Baseline PRD Only di GitHub Pages](https://teguhsetia-commits.github.io/access-qris-prd-only/). Beranda dan QRIS simulasi terverifikasi. |
 
-Server hanya dijalankan sementara untuk pengujian pada 1 Desember dan dihentikan setelahnya. Unggah source tidak melakukan deployment situs online.
+Server lokal digunakan sementara untuk pengujian pada 1 Desember. Versi publik disajikan sebagai situs statis.
 
 
 ## 13. Menjalankan website
